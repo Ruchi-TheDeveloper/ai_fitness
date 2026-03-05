@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Fitness Plan</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Your Personalized Plan</h2>
+
+<p><strong>BMI:</strong> {{bmi}}</p>
+<p><strong>Category:</strong> {{category}}</p>
+
+<h3>Workout Plan</h3>
+<ul>
+{% for w in workout %}
+<li>{{w}}</li>
+{% endfor %}
+</ul>
+
+<h3>Diet Plan</h3>
+<ul>
+{% for d in diet %}
+<li>{{d}}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+</body>
+</html>
